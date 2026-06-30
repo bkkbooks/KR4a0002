@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4a0002/WYG/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4a0002_WYG_000-1a, image: WYG1062/WYG1062-0001a.png}
+body:
+  text: 集部一楚詞
+  hash: sha256:242f5df36e18373be82e58e23f680122a294cba6be7812fef6cb83e059a4f1c1
+metadata:
+  title: 楚辭
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 07:40:27.857509'
+  source:
+    repository: kanripo
+    path: KR4a0002/KR4a0002_000.txt
+hash: sha256:e44b9bc1acac2335701a334de749f40d707607331cd3ca1b440e75d550b04d32

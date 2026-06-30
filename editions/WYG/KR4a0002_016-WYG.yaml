@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4a0002/WYG/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 楚辭
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 07:40:27.857509'
+  source:
+    repository: kanripo
+    path: KR4a0002/KR4a0002_016.txt
+hash: sha256:858545d50da1227e67954b4e581e44c45fb268fb65ada4fae4d8464dbd71508d

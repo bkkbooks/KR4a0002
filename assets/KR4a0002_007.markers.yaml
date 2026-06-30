@@ -1,0 +1,500 @@
+canonical_identifier: bkk:krp/KR4a0002/bkk/v1/markers/7
+seq: 7
+markers:
+  front:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4a0002_SBCK_007-1a01}
+  - {type: variant, offset: 0, length: 0, content: '', WYG: 欽定四庫全書}
+  - {type: page-break, offset: 0, content: '', id: KR4a0002_WYG_007-1a, image: WYG1062/WYG1062-0054a.png}
+  - {type: variant, offset: 2, length: 2, content: 卷第, WYG: 章句巻}
+  - {type: variant, offset: 5, length: 4, content: 校書郎臣, WYG: 漢}
+  body:
+  - {type: 'kr:newline', offset: 0, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl1}
+  - {type: line-break, offset: 0, content: '', id: KR4a0002_SBCK_007-1a02}
+  - {type: indent, offset: 0, content: 　　　　　　, id: KR4a0002_krp_007-bkkind1}
+  - {type: indent, offset: 5, content: 　, id: KR4a0002_krp_007-bkkind2}
+  - {type: variant, offset: 6, length: 1, content: 上, WYG: 撰}
+  - {type: 'kr:newline', offset: 7, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl2}
+  - {type: line-break, offset: 7, content: '', id: KR4a0002_SBCK_007-1a03}
+  - {type: indent, offset: 13, content: 　, id: KR4a0002_krp_007-bkkind3}
+  - {type: variant, offset: 13, length: 2, content: 離騷, WYG: ''}
+  - {type: 'kr:newline', offset: 15, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl3}
+  - {type: line-break, offset: 15, content: '', id: KR4a0002_SBCK_007-1a04}
+  - {type: 'kr:newline', offset: 32, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl4}
+  - {type: line-break, offset: 32, content: '', id: KR4a0002_SBCK_007-1a05}
+  - {type: variant, offset: 45, length: 1, content: 丗, WYG: 世}
+  - {type: variant, offset: 46, length: 1, content: 隱, WYG: 隠}
+  - {type: 'kr:newline', offset: 49, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl5}
+  - {type: line-break, offset: 49, content: '', id: KR4a0002_SBCK_007-1a06}
+  - {type: 'kr:newline', offset: 66, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl6}
+  - {type: line-break, offset: 66, content: '', id: KR4a0002_SBCK_007-1a07}
+  - {type: variant, offset: 71, length: 1, content: 荅, WYG: 答}
+  - {type: 'kr:newline', offset: 83, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl7}
+  - {type: line-break, offset: 83, content: '', id: KR4a0002_SBCK_007-1a08}
+  - {type: punctuation, offset: 86, content: (, id: KR4a0002_krp_007-bkkpn1}
+  - {type: variant, offset: 86, length: 17, content: 卜居漁父皆假設問荅以寄意耳而太史公, WYG: ''}
+  - {type: variant, offset: 96, length: 1, content: 寄, SBCK: 􅀉}
+  - {type: punctuation, offset: 103, content: /, id: KR4a0002_krp_007-bkkpn2}
+  - {type: page-break, offset: 103, content: '', id: KR4a0002_WYG_007-1b, image: WYG1062/WYG1062-0054b.png}
+  - {type: variant, offset: 105, length: 29, content: 傳劉向新序嵇康髙士傳或採楚詞莊子漁父之言以爲實録非也屈原旣, WYG: 既}
+  - {type: punctuation, offset: 120, content: ), id: KR4a0002_krp_007-bkkpn3}
+  - {type: 'kr:newline', offset: 120, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl8}
+  - {type: line-break, offset: 120, content: '', id: KR4a0002_SBCK_007-1a09}
+  - {type: punctuation, offset: 120, content: (, id: KR4a0002_krp_007-bkkpn4}
+  - {type: punctuation, offset: 126, content: /, id: KR4a0002_krp_007-bkkpn5}
+  - {type: punctuation, offset: 131, content: ), id: KR4a0002_krp_007-bkkpn6}
+  - {type: 'kr:newline', offset: 131, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl9}
+  - {type: page-break, offset: 131, content: '', id: KR4a0002_SBCK_007-1b}
+  - {type: 'kr:newline', offset: 131, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl10}
+  - {type: line-break, offset: 131, content: '', id: KR4a0002_SBCK_007-1b01}
+  - {type: punctuation, offset: 135, content: (, id: KR4a0002_krp_007-bkkpn7}
+  - {type: punctuation, offset: 137, content: /, id: KR4a0002_krp_007-bkkpn8}
+  - {type: punctuation, offset: 139, content: ), id: KR4a0002_krp_007-bkkpn9}
+  - {type: variant, offset: 139, length: 1, content: 游, WYG: 遊}
+  - {type: punctuation, offset: 143, content: (, id: KR4a0002_krp_007-bkkpn10}
+  - {type: punctuation, offset: 145, content: /, id: KR4a0002_krp_007-bkkpn11}
+  - {type: punctuation, offset: 147, content: ), id: KR4a0002_krp_007-bkkpn12}
+  - {type: punctuation, offset: 151, content: (, id: KR4a0002_krp_007-bkkpn13}
+  - {type: punctuation, offset: 152, content: /, id: KR4a0002_krp_007-bkkpn14}
+  - {type: punctuation, offset: 153, content: ), id: KR4a0002_krp_007-bkkpn15}
+  - {type: 'kr:newline', offset: 153, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl11}
+  - {type: line-break, offset: 153, content: '', id: KR4a0002_SBCK_007-1b02}
+  - {type: punctuation, offset: 153, content: (, id: KR4a0002_krp_007-bkkpn16}
+  - {type: variant, offset: 153, length: 1, content: 棘, SBCK: 􅁄}
+  - {type: punctuation, offset: 154, content: /, id: KR4a0002_krp_007-bkkpn17}
+  - {type: punctuation, offset: 155, content: ), id: KR4a0002_krp_007-bkkpn18}
+  - {type: punctuation, offset: 159, content: (, id: KR4a0002_krp_007-bkkpn19}
+  - {type: variant, offset: 160, length: 1, content: 黴, WYG: 黧}
+  - {type: variant, offset: 163, length: 10, content: 補曰皯古旱切黴力遟切, WYG: ''}
+  - {type: punctuation, offset: 166, content: /, id: KR4a0002_krp_007-bkkpn20}
+  - {type: punctuation, offset: 173, content: ), id: KR4a0002_krp_007-bkkpn21}
+  - {type: punctuation, offset: 177, content: (, id: KR4a0002_krp_007-bkkpn22}
+  - {type: variant, offset: 177, length: 1, content: 癯, WYG: 癭}
+  - {type: variant, offset: 178, length: 1, content: 痩, WYG: 瘦}
+  - {type: punctuation, offset: 179, content: /, id: KR4a0002_krp_007-bkkpn23}
+  - {type: punctuation, offset: 181, content: ), id: KR4a0002_krp_007-bkkpn24}
+  - {type: 'kr:newline', offset: 181, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl12}
+  - {type: line-break, offset: 181, content: '', id: KR4a0002_SBCK_007-1b03}
+  - {type: punctuation, offset: 181, content: (, id: KR4a0002_krp_007-bkkpn25}
+  - {type: variant, offset: 181, length: 5, content: 補曰槁音考, WYG: ''}
+  - {type: punctuation, offset: 184, content: /, id: KR4a0002_krp_007-bkkpn26}
+  - {type: punctuation, offset: 186, content: ), id: KR4a0002_krp_007-bkkpn27}
+  - {type: punctuation, offset: 192, content: (, id: KR4a0002_krp_007-bkkpn28}
+  - {type: punctuation, offset: 194, content: /, id: KR4a0002_krp_007-bkkpn29}
+  - {type: punctuation, offset: 196, content: ), id: KR4a0002_krp_007-bkkpn30}
+  - {type: 'kr:newline', offset: 204, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl13}
+  - {type: line-break, offset: 204, content: '', id: KR4a0002_SBCK_007-1b04}
+  - {type: punctuation, offset: 204, content: (, id: KR4a0002_krp_007-bkkpn31}
+  - {type: punctuation, offset: 208, content: /, id: KR4a0002_krp_007-bkkpn32}
+  - {type: variant, offset: 208, length: 4, content: 史記作歟, WYG: ''}
+  - {type: punctuation, offset: 212, content: ), id: KR4a0002_krp_007-bkkpn33}
+  - {type: punctuation, offset: 217, content: (, id: KR4a0002_krp_007-bkkpn34}
+  - {type: variant, offset: 218, length: 1, content: 爲, WYG: 為}
+  - {type: variant, offset: 219, length: 1, content: 遇, WYG: 遭}
+  - {type: variant, offset: 220, length: 1, content: 放, WYG: 謗}
+  - {type: variant, offset: 224, length: 8, content: 史記云何故而至此, WYG: ''}
+  - {type: punctuation, offset: 225, content: /, id: KR4a0002_krp_007-bkkpn35}
+  - {type: punctuation, offset: 232, content: ), id: KR4a0002_krp_007-bkkpn36}
+  - {type: 'kr:newline', offset: 234, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl14}
+  - {type: line-break, offset: 234, content: '', id: KR4a0002_SBCK_007-1b05}
+  - {type: punctuation, offset: 239, content: (, id: KR4a0002_krp_007-bkkpn37}
+  - {type: variant, offset: 243, length: 14, content: 一作世人皆濁史記作舉世混濁而, WYG: ''}
+  - {type: punctuation, offset: 254, content: /, id: KR4a0002_krp_007-bkkpn38}
+  - {type: variant, offset: 260, length: 11, content: 衆人皆醉而我獨醒我獨清, WYG: 巳}
+  - {type: punctuation, offset: 268, content: ), id: KR4a0002_krp_007-bkkpn39}
+  - {type: 'kr:newline', offset: 268, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl15}
+  - {type: line-break, offset: 268, content: '', id: KR4a0002_SBCK_007-1b06}
+  - {type: punctuation, offset: 271, content: (, id: KR4a0002_krp_007-bkkpn40}
+  - {type: variant, offset: 272, length: 2, content: 潔已, WYG: 良}
+  - {type: punctuation, offset: 273, content: /, id: KR4a0002_krp_007-bkkpn41}
+  - {type: punctuation, offset: 275, content: ), id: KR4a0002_krp_007-bkkpn42}
+  - {type: punctuation, offset: 279, content: (, id: KR4a0002_krp_007-bkkpn43}
+  - {type: variant, offset: 283, length: 6, content: 一云巧佞曲也, WYG: ''}
+  - {type: punctuation, offset: 284, content: /, id: KR4a0002_krp_007-bkkpn44}
+  - {type: punctuation, offset: 289, content: ), id: KR4a0002_krp_007-bkkpn45}
+  - {type: 'kr:newline', offset: 292, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl16}
+  - {type: line-break, offset: 292, content: '', id: KR4a0002_SBCK_007-1b07}
+  - {type: punctuation, offset: 292, content: (, id: KR4a0002_krp_007-bkkpn46}
+  - {type: variant, offset: 292, length: 1, content: 廉, WYG: 亷}
+  - {type: punctuation, offset: 294, content: /, id: KR4a0002_krp_007-bkkpn47}
+  - {type: punctuation, offset: 296, content: ), id: KR4a0002_krp_007-bkkpn48}
+  - {type: punctuation, offset: 300, content: (, id: KR4a0002_krp_007-bkkpn49}
+  - {type: variant, offset: 300, length: 1, content: 弃, WYG: 棄}
+  - {type: variant, offset: 304, length: 8, content: 一本此句末有爾字, WYG: ''}
+  - {type: punctuation, offset: 306, content: /, id: KR4a0002_krp_007-bkkpn50}
+  - {type: punctuation, offset: 312, content: ), id: KR4a0002_krp_007-bkkpn51}
+  - {type: punctuation, offset: 315, content: (, id: KR4a0002_krp_007-bkkpn52}
+  - {type: variant, offset: 315, length: 1, content: 隱, WYG: 隠}
+  - {type: punctuation, offset: 317, content: /, id: KR4a0002_krp_007-bkkpn53}
+  - {type: punctuation, offset: 319, content: ), id: KR4a0002_krp_007-bkkpn54}
+  - {type: 'kr:newline', offset: 321, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl17}
+  - {type: line-break, offset: 321, content: '', id: KR4a0002_SBCK_007-1b08}
+  - {type: punctuation, offset: 326, content: (, id: KR4a0002_krp_007-bkkpn55}
+  - {type: variant, offset: 332, length: 14, content: 史記云夫聖人者一本物上有萬字, WYG: ''}
+  - {type: punctuation, offset: 336, content: /, id: KR4a0002_krp_007-bkkpn56}
+  - {type: punctuation, offset: 346, content: ), id: KR4a0002_krp_007-bkkpn57}
+  - {type: 'kr:newline', offset: 350, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl18}
+  - {type: line-break, offset: 350, content: '', id: KR4a0002_SBCK_007-1b09}
+  - {type: punctuation, offset: 352, content: (, id: KR4a0002_krp_007-bkkpn58}
+  - {type: variant, offset: 352, length: 1, content: 隨, WYG: 随}
+  - {type: punctuation, offset: 354, content: /, id: KR4a0002_krp_007-bkkpn59}
+  - {type: variant, offset: 355, length: 1, content: 圎, WYG: 圓}
+  - {type: punctuation, offset: 356, content: ), id: KR4a0002_krp_007-bkkpn60}
+  - {type: variant, offset: 359, length: 13, content: 濁一作舉世皆濁史記云舉世混, WYG: ''}
+  - {type: punctuation, offset: 360, content: (, id: KR4a0002_krp_007-bkkpn61}
+  - {type: punctuation, offset: 367, content: /, id: KR4a0002_krp_007-bkkpn62}
+  - {type: punctuation, offset: 373, content: ), id: KR4a0002_krp_007-bkkpn63}
+  - {type: 'kr:newline', offset: 376, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl19}
+  - {type: page-break, offset: 376, content: '', id: KR4a0002_SBCK_007-2a}
+  - {type: 'kr:newline', offset: 376, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl20}
+  - {type: line-break, offset: 376, content: '', id: KR4a0002_SBCK_007-2a01}
+  - {type: punctuation, offset: 378, content: (, id: KR4a0002_krp_007-bkkpn64}
+  - {type: variant, offset: 382, length: 18, content: 史記作隨其流補曰淈古没切又乎沒切濁也, WYG: ''}
+  - {type: punctuation, offset: 389, content: /, id: KR4a0002_krp_007-bkkpn65}
+  - {type: punctuation, offset: 400, content: ), id: KR4a0002_krp_007-bkkpn66}
+  - {type: punctuation, offset: 404, content: (, id: KR4a0002_krp_007-bkkpn67}
+  - {type: variant, offset: 405, length: 1, content: 沈, WYG: 沉}
+  - {type: punctuation, offset: 406, content: /, id: KR4a0002_krp_007-bkkpn68}
+  - {type: variant, offset: 407, length: 12, content: 也五臣云淈泥揚波稍隨其流, WYG: ''}
+  - {type: punctuation, offset: 408, content: ), id: KR4a0002_krp_007-bkkpn69}
+  - {type: 'kr:newline', offset: 408, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl21}
+  - {type: line-break, offset: 408, content: '', id: KR4a0002_SBCK_007-2a02}
+  - {type: punctuation, offset: 408, content: (, id: KR4a0002_krp_007-bkkpn70}
+  - {type: punctuation, offset: 414, content: /, id: KR4a0002_krp_007-bkkpn71}
+  - {type: punctuation, offset: 420, content: ), id: KR4a0002_krp_007-bkkpn72}
+  - {type: punctuation, offset: 429, content: (, id: KR4a0002_krp_007-bkkpn73}
+  - {type: punctuation, offset: 433, content: /, id: KR4a0002_krp_007-bkkpn74}
+  - {type: variant, offset: 433, length: 6, content: 補曰餔布乎切, WYG: ''}
+  - {type: punctuation, offset: 437, content: ), id: KR4a0002_krp_007-bkkpn75}
+  - {type: 'kr:newline', offset: 437, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl22}
+  - {type: line-break, offset: 437, content: '', id: KR4a0002_SBCK_007-2a03}
+  - {type: punctuation, offset: 437, content: (, id: KR4a0002_krp_007-bkkpn76}
+  - {type: punctuation, offset: 438, content: /, id: KR4a0002_krp_007-bkkpn77}
+  - {type: punctuation, offset: 439, content: ), id: KR4a0002_krp_007-bkkpn78}
+  - {type: punctuation, offset: 443, content: (, id: KR4a0002_krp_007-bkkpn79}
+  - {type: variant, offset: 446, length: 43, content: 也文選釃作醨五臣云餔糟歠醨微同其事也餔食也歠飲也糟醨皆酒滓補曰釃力支切以水䍤糟也醨薄酒, WYG: ''}
+  - {type: punctuation, offset: 458, content: /, id: KR4a0002_krp_007-bkkpn80}
+  - {type: punctuation, offset: 473, content: ), id: KR4a0002_krp_007-bkkpn81}
+  - {type: 'kr:newline', offset: 473, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl23}
+  - {type: line-break, offset: 473, content: '', id: KR4a0002_SBCK_007-2a04}
+  - {type: punctuation, offset: 473, content: (, id: KR4a0002_krp_007-bkkpn82}
+  - {type: punctuation, offset: 482, content: /, id: KR4a0002_krp_007-bkkpn83}
+  - {type: punctuation, offset: 490, content: ), id: KR4a0002_krp_007-bkkpn84}
+  - {type: punctuation, offset: 496, content: (, id: KR4a0002_krp_007-bkkpn85}
+  - {type: variant, offset: 499, length: 12, content: 直五臣云深思謂憂君與民也, WYG: 道}
+  - {type: punctuation, offset: 501, content: /, id: KR4a0002_krp_007-bkkpn86}
+  - {type: punctuation, offset: 506, content: ), id: KR4a0002_krp_007-bkkpn87}
+  - {type: 'kr:newline', offset: 506, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl24}
+  - {type: line-break, offset: 506, content: '', id: KR4a0002_SBCK_007-2a05}
+  - {type: punctuation, offset: 506, content: (, id: KR4a0002_krp_007-bkkpn88}
+  - {type: punctuation, offset: 509, content: /, id: KR4a0002_krp_007-bkkpn89}
+  - {type: punctuation, offset: 511, content: ), id: KR4a0002_krp_007-bkkpn90}
+  - {type: variant, offset: 514, length: 1, content: 爲, WYG: 為}
+  - {type: punctuation, offset: 515, content: (, id: KR4a0002_krp_007-bkkpn91}
+  - {type: variant, offset: 515, length: 1, content: 逺, WYG: 違}
+  - {type: variant, offset: 519, length: 15, content: 史記云何故懷瑾握瑜而自令見放爲, WYG: ''}
+  - {type: punctuation, offset: 525, content: /, id: KR4a0002_krp_007-bkkpn92}
+  - {type: punctuation, offset: 534, content: ), id: KR4a0002_krp_007-bkkpn93}
+  - {type: 'kr:newline', offset: 536, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl25}
+  - {type: line-break, offset: 536, content: '', id: KR4a0002_SBCK_007-2a06}
+  - {type: punctuation, offset: 540, content: (, id: KR4a0002_krp_007-bkkpn94}
+  - {type: punctuation, offset: 543, content: /, id: KR4a0002_krp_007-bkkpn95}
+  - {type: punctuation, offset: 546, content: ), id: KR4a0002_krp_007-bkkpn96}
+  - {type: page-break, offset: 546, content: '', id: KR4a0002_WYG_007-2a, image: WYG1062/WYG1062-0054c.png}
+  - {type: punctuation, offset: 552, content: (, id: KR4a0002_krp_007-bkkpn97}
+  - {type: variant, offset: 554, length: 1, content: 坌, WYG: 岔}
+  - {type: variant, offset: 556, length: 36, content: 補曰荀子云新浴者振其衣新沐者彈其冠人之情也其誰能以巳之僬僬受人之掝掝者哉, WYG: ''}
+  - {type: punctuation, offset: 558, content: /, id: KR4a0002_krp_007-bkkpn98}
+  - {type: punctuation, offset: 564, content: ), id: KR4a0002_krp_007-bkkpn99}
+  - {type: 'kr:newline', offset: 564, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl26}
+  - {type: line-break, offset: 564, content: '', id: KR4a0002_SBCK_007-2a07}
+  - {type: punctuation, offset: 564, content: (, id: KR4a0002_krp_007-bkkpn100}
+  - {type: punctuation, offset: 578, content: /, id: KR4a0002_krp_007-bkkpn101}
+  - {type: punctuation, offset: 592, content: ), id: KR4a0002_krp_007-bkkpn102}
+  - {type: 'kr:newline', offset: 598, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl27}
+  - {type: line-break, offset: 598, content: '', id: KR4a0002_SBCK_007-2a08}
+  - {type: punctuation, offset: 598, content: (, id: KR4a0002_krp_007-bkkpn103}
+  - {type: variant, offset: 598, length: 1, content: 袪, WYG: 祛}
+  - {type: punctuation, offset: 600, content: /, id: KR4a0002_krp_007-bkkpn104}
+  - {type: punctuation, offset: 602, content: ), id: KR4a0002_krp_007-bkkpn105}
+  - {type: punctuation, offset: 609, content: (, id: KR4a0002_krp_007-bkkpn106}
+  - {type: variant, offset: 609, length: 2, content: 已淸, WYG: 察察清}
+  - {type: variant, offset: 613, length: 19, content: 五臣云察察潔白也史記云又誰能以身之察察, WYG: ''}
+  - {type: punctuation, offset: 619, content: /, id: KR4a0002_krp_007-bkkpn107}
+  - {type: punctuation, offset: 629, content: ), id: KR4a0002_krp_007-bkkpn108}
+  - {type: 'kr:newline', offset: 629, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl28}
+  - {type: line-break, offset: 629, content: '', id: KR4a0002_SBCK_007-2a09}
+  - {type: punctuation, offset: 629, content: (, id: KR4a0002_krp_007-bkkpn109}
+  - {type: punctuation, offset: 631, content: /, id: KR4a0002_krp_007-bkkpn110}
+  - {type: punctuation, offset: 632, content: ), id: KR4a0002_krp_007-bkkpn111}
+  - {type: punctuation, offset: 639, content: (, id: KR4a0002_krp_007-bkkpn112}
+  - {type: variant, offset: 639, length: 1, content: 蒙, WYG: 䝉}
+  - {type: variant, offset: 643, length: 31, content: 補曰汶音門汶濛沾辱也一音昏荀子注引此作惛惛惛惛不明也惛門昏二音, WYG: ''}
+  - {type: punctuation, offset: 649, content: /, id: KR4a0002_krp_007-bkkpn113}
+  - {type: punctuation, offset: 659, content: ), id: KR4a0002_krp_007-bkkpn114}
+  - {type: 'kr:newline', offset: 659, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl29}
+  - {type: page-break, offset: 659, content: '', id: KR4a0002_SBCK_007-2b}
+  - {type: 'kr:newline', offset: 659, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl30}
+  - {type: line-break, offset: 659, content: '', id: KR4a0002_SBCK_007-2b01}
+  - {type: punctuation, offset: 659, content: (, id: KR4a0002_krp_007-bkkpn115}
+  - {type: punctuation, offset: 667, content: /, id: KR4a0002_krp_007-bkkpn116}
+  - {type: punctuation, offset: 674, content: ), id: KR4a0002_krp_007-bkkpn117}
+  - {type: punctuation, offset: 678, content: (, id: KR4a0002_krp_007-bkkpn118}
+  - {type: variant, offset: 679, length: 1, content: 沈, WYG: 沉}
+  - {type: variant, offset: 682, length: 9, content: 史記作常流常音長葬, WYG: 塟}
+  - {type: punctuation, offset: 684, content: /, id: KR4a0002_krp_007-bkkpn119}
+  - {type: punctuation, offset: 690, content: ), id: KR4a0002_krp_007-bkkpn120}
+  - {type: 'kr:newline', offset: 691, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl31}
+  - {type: line-break, offset: 691, content: '', id: KR4a0002_SBCK_007-2b02}
+  - {type: punctuation, offset: 697, content: (, id: KR4a0002_krp_007-bkkpn121}
+  - {type: variant, offset: 701, length: 15, content: 一無之字史記云而葬乎江魚腹中耳, WYG: 又}
+  - {type: punctuation, offset: 707, content: /, id: KR4a0002_krp_007-bkkpn122}
+  - {type: punctuation, offset: 716, content: ), id: KR4a0002_krp_007-bkkpn123}
+  - {type: 'kr:newline', offset: 719, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl32}
+  - {type: line-break, offset: 719, content: '', id: KR4a0002_SBCK_007-2b03}
+  - {type: punctuation, offset: 723, content: (, id: KR4a0002_krp_007-bkkpn124}
+  - {type: variant, offset: 723, length: 3, content: 皓皓猶, WYG: ''}
+  - {type: variant, offset: 728, length: 0, content: '', WYG: 眀}
+  - {type: variant, offset: 729, length: 12, content: 皓一作皎五臣云皓白喻貞潔, WYG: ''}
+  - {type: punctuation, offset: 732, content: /, id: KR4a0002_krp_007-bkkpn125}
+  - {type: punctuation, offset: 741, content: ), id: KR4a0002_krp_007-bkkpn126}
+  - {type: variant, offset: 742, length: 1, content: 蒙, WYG: 䝉}
+  - {type: 'kr:newline', offset: 747, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl33}
+  - {type: line-break, offset: 747, content: '', id: KR4a0002_SBCK_007-2b04}
+  - {type: punctuation, offset: 749, content: (, id: KR4a0002_krp_007-bkkpn127}
+  - {type: variant, offset: 750, length: 1, content: 點, SBCK: 􅀧}
+  - {type: variant, offset: 750, length: 1, content: 點, WYG: 㸃}
+  - {type: variant, offset: 752, length: 20, content: 也一無而字塵埃史記作温蠖說者曰温蠖猶惛憒, WYG: ''}
+  - {type: punctuation, offset: 761, content: /, id: KR4a0002_krp_007-bkkpn128}
+  - {type: variant, offset: 764, length: 1, content: 說, SBCK: 􅀃}
+  - {type: punctuation, offset: 773, content: ), id: KR4a0002_krp_007-bkkpn129}
+  - {type: 'kr:newline', offset: 778, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl34}
+  - {type: line-break, offset: 778, content: '', id: KR4a0002_SBCK_007-2b05}
+  - {type: variant, offset: 778, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: punctuation, offset: 779, content: (, id: KR4a0002_krp_007-bkkpn130}
+  - {type: variant, offset: 779, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: variant, offset: 780, length: 1, content: 離, WYG: 難}
+  - {type: variant, offset: 781, length: 1, content: 齗, WYG: 㫁}
+  - {type: variant, offset: 783, length: 13, content: 莞一作莧補曰莞爾微笑胡扳切, WYG: ''}
+  - {type: punctuation, offset: 788, content: /, id: KR4a0002_krp_007-bkkpn131}
+  - {type: variant, offset: 792, length: 1, content: 笑, SBCK: 􅀏}
+  - {type: punctuation, offset: 796, content: ), id: KR4a0002_krp_007-bkkpn132}
+  - {type: punctuation, offset: 800, content: (, id: KR4a0002_krp_007-bkkpn133}
+  - {type: variant, offset: 801, length: 1, content: 舩, WYG: 船}
+  - {type: variant, offset: 804, length: 85, content: 枻一作􅢁補曰音曵舷舩邊也歌曰一本歌上有乃字滄浪之水淸兮喻世昭明補曰浪音郎禹貢嶓冡導漾東流爲漢又東爲滄浪之水注云漾水至武都爲漢至江夏謂之夏水又東爲滄浪之水在荆州孟軻云有孺子, WYG: ''}
+  - {type: punctuation, offset: 806, content: /, id: KR4a0002_krp_007-bkkpn134}
+  - {type: punctuation, offset: 810, content: /, id: KR4a0002_krp_007-bkkpn135}
+  - {type: punctuation, offset: 811, content: ), id: KR4a0002_krp_007-bkkpn136}
+  - {type: 'kr:newline', offset: 811, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl35}
+  - {type: line-break, offset: 811, content: '', id: KR4a0002_SBCK_007-2b06}
+  - {type: punctuation, offset: 811, content: (, id: KR4a0002_krp_007-bkkpn137}
+  - {type: punctuation, offset: 814, content: /, id: KR4a0002_krp_007-bkkpn138}
+  - {type: punctuation, offset: 816, content: ), id: KR4a0002_krp_007-bkkpn139}
+  - {type: punctuation, offset: 818, content: (, id: KR4a0002_krp_007-bkkpn140}
+  - {type: punctuation, offset: 822, content: /, id: KR4a0002_krp_007-bkkpn141}
+  - {type: punctuation, offset: 825, content: ), id: KR4a0002_krp_007-bkkpn142}
+  - {type: punctuation, offset: 831, content: (, id: KR4a0002_krp_007-bkkpn143}
+  - {type: punctuation, offset: 836, content: /, id: KR4a0002_krp_007-bkkpn144}
+  - {type: punctuation, offset: 841, content: ), id: KR4a0002_krp_007-bkkpn145}
+  - {type: 'kr:newline', offset: 841, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl36}
+  - {type: line-break, offset: 841, content: '', id: KR4a0002_SBCK_007-2b07}
+  - {type: punctuation, offset: 841, content: (, id: KR4a0002_krp_007-bkkpn146}
+  - {type: variant, offset: 843, length: 1, content: 冡, SBCK: 􅃁}
+  - {type: variant, offset: 859, length: 1, content: 漾, SBCK: 􅃞}
+  - {type: punctuation, offset: 862, content: /, id: KR4a0002_krp_007-bkkpn147}
+  - {type: punctuation, offset: 883, content: ), id: KR4a0002_krp_007-bkkpn148}
+  - {type: 'kr:newline', offset: 883, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl37}
+  - {type: line-break, offset: 883, content: '', id: KR4a0002_SBCK_007-2b08}
+  - {type: punctuation, offset: 883, content: (, id: KR4a0002_krp_007-bkkpn149}
+  - {type: variant, offset: 895, length: 1, content: 淸, WYG: 清}
+  - {type: variant, offset: 897, length: 99, content: 可以濯我纓滄浪之水濁兮可以濯我足清斯濯纓濁斯濯足矣自取之也水經云武當縣西北漢水中有洲名滄浪洲地說曰水出荆山東南流爲滄浪之水是近楚都故漁父歌云云余案尚書禹貢言導漾水東流爲漢又東爲滄浪之水不言過而言爲者, WYG: 喻世昭}
+  - {type: punctuation, offset: 904, content: /, id: KR4a0002_krp_007-bkkpn150}
+  - {type: punctuation, offset: 925, content: ), id: KR4a0002_krp_007-bkkpn151}
+  - {type: 'kr:newline', offset: 925, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl38}
+  - {type: line-break, offset: 925, content: '', id: KR4a0002_SBCK_007-2b09}
+  - {type: punctuation, offset: 925, content: (, id: KR4a0002_krp_007-bkkpn152}
+  - {type: variant, offset: 944, length: 1, content: 說, SBCK: 􅀃}
+  - {type: punctuation, offset: 946, content: /, id: KR4a0002_krp_007-bkkpn153}
+  - {type: punctuation, offset: 967, content: ), id: KR4a0002_krp_007-bkkpn154}
+  - {type: 'kr:newline', offset: 967, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl39}
+  - {type: page-break, offset: 967, content: '', id: KR4a0002_SBCK_007-3a}
+  - {type: 'kr:newline', offset: 967, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl40}
+  - {type: line-break, offset: 967, content: '', id: KR4a0002_SBCK_007-3a01}
+  - {type: punctuation, offset: 967, content: (, id: KR4a0002_krp_007-bkkpn155}
+  - {type: punctuation, offset: 988, content: /, id: KR4a0002_krp_007-bkkpn156}
+  - {type: variant, offset: 997, length: 29, content: 非它水蓋漢沔水自下有滄浪通稱耳漁父歌之不違水地冝以尚書爲正, WYG: ''}
+  - {type: variant, offset: 1002, length: 1, content: 沔, SBCK: 􅃆}
+  - {type: punctuation, offset: 1009, content: ), id: KR4a0002_krp_007-bkkpn157}
+  - {type: 'kr:newline', offset: 1009, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl41}
+  - {type: line-break, offset: 1009, content: '', id: KR4a0002_SBCK_007-3a02}
+  - {type: punctuation, offset: 1009, content: (, id: KR4a0002_krp_007-bkkpn158}
+  - {type: punctuation, offset: 1018, content: /, id: KR4a0002_krp_007-bkkpn159}
+  - {type: punctuation, offset: 1026, content: ), id: KR4a0002_krp_007-bkkpn160}
+  - {type: punctuation, offset: 1031, content: (, id: KR4a0002_krp_007-bkkpn161}
+  - {type: punctuation, offset: 1037, content: /, id: KR4a0002_krp_007-bkkpn162}
+  - {type: variant, offset: 1037, length: 20, content: 吾一作我五臣云清喻明時可以修飾冠纓而仕也, WYG: ''}
+  - {type: punctuation, offset: 1043, content: ), id: KR4a0002_krp_007-bkkpn163}
+  - {type: 'kr:newline', offset: 1043, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl42}
+  - {type: line-break, offset: 1043, content: '', id: KR4a0002_SBCK_007-3a03}
+  - {type: punctuation, offset: 1043, content: (, id: KR4a0002_krp_007-bkkpn164}
+  - {type: punctuation, offset: 1050, content: /, id: KR4a0002_krp_007-bkkpn165}
+  - {type: punctuation, offset: 1057, content: ), id: KR4a0002_krp_007-bkkpn166}
+  - {type: punctuation, offset: 1063, content: (, id: KR4a0002_krp_007-bkkpn167}
+  - {type: variant, offset: 1064, length: 1, content: 丗, WYG: 世}
+  - {type: punctuation, offset: 1065, content: /, id: KR4a0002_krp_007-bkkpn168}
+  - {type: variant, offset: 1066, length: 1, content: 闇, WYG: 閽}
+  - {type: punctuation, offset: 1067, content: ), id: KR4a0002_krp_007-bkkpn169}
+  - {type: 'kr:newline', offset: 1070, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl43}
+  - {type: line-break, offset: 1070, content: '', id: KR4a0002_SBCK_007-3a04}
+  - {type: punctuation, offset: 1072, content: (, id: KR4a0002_krp_007-bkkpn170}
+  - {type: variant, offset: 1073, length: 1, content: 隱, WYG: 隠}
+  - {type: variant, offset: 1076, length: 17, content: 吾一作我五臣云濁喻亂丗可以抗足逺去, WYG: ''}
+  - {type: punctuation, offset: 1083, content: /, id: KR4a0002_krp_007-bkkpn171}
+  - {type: punctuation, offset: 1093, content: ), id: KR4a0002_krp_007-bkkpn172}
+  - {type: 'kr:newline', offset: 1099, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl44}
+  - {type: line-break, offset: 1099, content: '', id: KR4a0002_SBCK_007-3a05}
+  - {type: punctuation, offset: 1099, content: (, id: KR4a0002_krp_007-bkkpn173}
+  - {type: variant, offset: 1101, length: 1, content: 眞, WYG: 真}
+  - {type: variant, offset: 1103, length: 166, content: 補曰藝文志云屈原賦二十五篇然則自騷經至漁父皆賦也後之作者茍得其一體可以名家矣而梁蕭統作文選自騷經卜居漁父之外九歌去其五九章去其八然司馬相如大人賦率用逺遊之語史記屈原傳獨載懐沙之賦楊雄作伴牢愁亦旁惜誦至懷沙統所去取未必當也自漢以來靡麗之賦勸百而諷一無復惻隱古詩之義故子雲有曲終奏雅之譏而統乃以屈子與後丗詞人同日而論其識如此則其文可知矣, WYG: ''}
+  - {type: punctuation, offset: 1120, content: /, id: KR4a0002_krp_007-bkkpn174}
+  - {type: punctuation, offset: 1141, content: ), id: KR4a0002_krp_007-bkkpn175}
+  - {type: 'kr:newline', offset: 1141, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl45}
+  - {type: line-break, offset: 1141, content: '', id: KR4a0002_SBCK_007-3a06}
+  - {type: punctuation, offset: 1141, content: (, id: KR4a0002_krp_007-bkkpn176}
+  - {type: punctuation, offset: 1162, content: /, id: KR4a0002_krp_007-bkkpn177}
+  - {type: punctuation, offset: 1183, content: ), id: KR4a0002_krp_007-bkkpn178}
+  - {type: 'kr:newline', offset: 1183, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl46}
+  - {type: line-break, offset: 1183, content: '', id: KR4a0002_SBCK_007-3a07}
+  - {type: punctuation, offset: 1183, content: (, id: KR4a0002_krp_007-bkkpn179}
+  - {type: punctuation, offset: 1204, content: /, id: KR4a0002_krp_007-bkkpn180}
+  - {type: punctuation, offset: 1225, content: ), id: KR4a0002_krp_007-bkkpn181}
+  - {type: 'kr:newline', offset: 1225, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl47}
+  - {type: line-break, offset: 1225, content: '', id: KR4a0002_SBCK_007-3a08}
+  - {type: punctuation, offset: 1225, content: (, id: KR4a0002_krp_007-bkkpn182}
+  - {type: punctuation, offset: 1246, content: /, id: KR4a0002_krp_007-bkkpn183}
+  - {type: punctuation, offset: 1267, content: ), id: KR4a0002_krp_007-bkkpn184}
+  - {type: 'kr:newline', offset: 1267, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl48}
+  - {type: line-break, offset: 1267, content: '', id: KR4a0002_SBCK_007-3a09}
+  - {type: punctuation, offset: 1267, content: (, id: KR4a0002_krp_007-bkkpn185}
+  - {type: punctuation, offset: 1268, content: /, id: KR4a0002_krp_007-bkkpn186}
+  - {type: punctuation, offset: 1269, content: ), id: KR4a0002_krp_007-bkkpn187}
+  - {type: 'kr:newline', offset: 1269, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl49}
+  - {type: page-break, offset: 1269, content: '', id: KR4a0002_SBCK_007-3b}
+  - {type: 'kr:newline', offset: 1269, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl50}
+  - {type: 'kr:newline', offset: 1269, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl51}
+  - {type: line-break, offset: 1269, content: '', id: KR4a0002_SBCK_007-3b01}
+  - {type: page-break, offset: 1269, content: '', id: KR4a0002_WYG_007-2b, image: WYG1062/WYG1062-0054d.png}
+  - {type: variant, offset: 1271, length: 2, content: 卷第, WYG: 章句巻}
+  - {type: 'kr:newline', offset: 1274, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl52}
+  - {type: page-break, offset: 1274, content: '', id: KR4a0002_SBCK_007-4a}
+  - {type: 'kr:newline', offset: 1274, content: '
+
+      ', id: KR4a0002_krp_007-bkkkrnewl53}
+  back: []
+hash: sha256:a6b581664980a884d63deaea51566d01b5d1b7adbb3549cbf42f8c738fe2866e
