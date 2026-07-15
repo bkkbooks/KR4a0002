@@ -54,71 +54,173 @@ assets:
   - {seq: 15, role: markers, filename: assets/KR4a0002_015-WYG.markers.yaml, hash: 'sha256:e5d3d339b88728fa95b80582af19fdbd84cce65b5eb5961243ef1b06e4b09523'}
   - {seq: 17, role: markers, filename: assets/KR4a0002_017-WYG.markers.yaml, hash: 'sha256:60919a6c823d56a465fe8e62543b635815e9d84e5fb07dc1b43805e27a0e0be2'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR4a0002_WYG_000-1a, span: [body, 0, 5]}
+- ref:
+    seq: 0
+    marker_id: KR4a0002_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 5
   label: juan 000
   type: section
   level: 1
-- ref: {seq: 1, marker_id: KR4a0002_WYG_000-1b, span: [body, 0, 14581]}
+- ref:
+    seq: 1
+    marker_id: KR4a0002_WYG_000-1b
+    span:
+    - body
+    - 0
+    - 14581
   label: juan 001
   type: section
   level: 1
-- ref: {seq: 2, marker_id: KR4a0002_WYG_002-2a, span: [body, 0, 7686]}
+- ref:
+    seq: 2
+    marker_id: KR4a0002_WYG_002-2a
+    span:
+    - body
+    - 0
+    - 7686
   label: juan 002
   type: section
   level: 1
-- ref: {seq: 3, marker_id: KR4a0002_WYG_003-1a, span: [body, 0, 8175]}
+- ref:
+    seq: 3
+    marker_id: KR4a0002_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 8175
   label: juan 003
   type: section
   level: 1
-- ref: {seq: 4, marker_id: KR4a0002_WYG_004-1a, span: [body, 0, 13899]}
+- ref:
+    seq: 4
+    marker_id: KR4a0002_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 13899
   label: juan 004
   type: section
   level: 1
-- ref: {seq: 5, marker_id: KR4a0002_WYG_005-1a, span: [body, 0, 3334]}
+- ref:
+    seq: 5
+    marker_id: KR4a0002_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 3334
   label: juan 005
   type: section
   level: 1
-- ref: {seq: 6, marker_id: KR4a0002_WYG_006-1a, span: [body, 0, 719]}
+- ref:
+    seq: 6
+    marker_id: KR4a0002_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 719
   label: juan 006
   type: section
   level: 1
-- ref: {seq: 7, marker_id: KR4a0002_WYG_007-1a, span: [body, 0, 466]}
+- ref:
+    seq: 7
+    marker_id: KR4a0002_WYG_007-1a
+    span:
+    - body
+    - 0
+    - 466
   label: juan 007
   type: section
   level: 1
-- ref: {seq: 8, marker_id: KR4a0002_WYG_008-1a, span: [body, 0, 4784]}
+- ref:
+    seq: 8
+    marker_id: KR4a0002_WYG_008-1a
+    span:
+    - body
+    - 0
+    - 4784
   label: juan 008
   type: section
   level: 1
-- ref: {seq: 9, marker_id: KR4a0002_WYG_009-1a, span: [body, 0, 6164]}
+- ref:
+    seq: 9
+    marker_id: KR4a0002_WYG_009-1a
+    span:
+    - body
+    - 0
+    - 6164
   label: juan 009
   type: section
   level: 1
-- ref: {seq: 10, marker_id: KR4a0002_WYG_010-1a, span: [body, 0, 4559]}
+- ref:
+    seq: 10
+    marker_id: KR4a0002_WYG_010-1a
+    span:
+    - body
+    - 0
+    - 4559
   label: juan 010
   type: section
   level: 1
-- ref: {seq: 11, marker_id: KR4a0002_WYG_011-1a, span: [body, 0, 1847]}
+- ref:
+    seq: 11
+    marker_id: KR4a0002_WYG_011-1a
+    span:
+    - body
+    - 0
+    - 1847
   label: juan 011
   type: section
   level: 1
-- ref: {seq: 12, marker_id: KR4a0002_WYG_012-1a, span: [body, 0, 770]}
+- ref:
+    seq: 12
+    marker_id: KR4a0002_WYG_012-1a
+    span:
+    - body
+    - 0
+    - 770
   label: juan 012
   type: section
   level: 1
-- ref: {seq: 13, marker_id: KR4a0002_WYG_013-1a, span: [body, 0, 8881]}
+- ref:
+    seq: 13
+    marker_id: KR4a0002_WYG_013-1a
+    span:
+    - body
+    - 0
+    - 8881
   label: juan 013
   type: section
   level: 1
-- ref: {seq: 14, marker_id: KR4a0002_WYG_014-1a, span: [body, 0, 3423]}
+- ref:
+    seq: 14
+    marker_id: KR4a0002_WYG_014-1a
+    span:
+    - body
+    - 0
+    - 3423
   label: juan 014
   type: section
   level: 1
-- ref: {seq: 15, marker_id: KR4a0002_WYG_015-1a, span: [body, 0, 3883]}
+- ref:
+    seq: 15
+    marker_id: KR4a0002_WYG_015-1a
+    span:
+    - body
+    - 0
+    - 3883
   label: juan 015
   type: section
   level: 1
-- ref: {seq: 17, marker_id: KR4a0002_WYG_000-1a, span: [body, 0, 102661]}
+- ref:
+    seq: 17
+    marker_id: KR4a0002_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 102661
   label: juan 017
   type: section
   level: 1
