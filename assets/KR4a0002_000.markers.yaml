@@ -32,6 +32,7 @@ markers:
       ', id: KR4a0002_krp_000-bkkkrnewl4}
   - {type: line-break, offset: 88, content: '', id: KR4a0002_SBCK_000-1a04}
   - {type: punctuation, offset: 88, content: (, id: KR4a0002_krp_000-bkkpn10}
+  - {type: 'voice:problem', offset: 88, length: 0, id: KR4a0002_bkk_000-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 88}
   - {type: variant, offset: 89, length: 31, content: 而吳有嚴助朱買臣貴顯漢朝故世傳楚辭漢護左都水使者光禄大夫臣劉向, WYG: ''}
   - {type: punctuation, offset: 97, content: /, id: KR4a0002_krp_000-bkkpn11}
   body:
@@ -41,6 +42,7 @@ markers:
       ', id: KR4a0002_krp_000-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR4a0002_SBCK_000-1a05}
   - {type: indent, offset: 0, content: 　, id: KR4a0002_krp_000-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR4a0002_bkk_000-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: substitution, offset: 8, original: 禄, replacement: 祿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20754}}
   - {type: 'kr:newline', offset: 15, content: '
 
@@ -261,4 +263,4 @@ markers:
 
       ', id: KR4a0002_krp_000-bkkkrnewl33}
   back: []
-hash: sha256:4a59fc1608a1e0eb098ffb680509eee6aa5db56ad08ab2d11b7c7001f5931913
+hash: sha256:3ccee54b860db2d4aa89e40066e65fa3fd2668077dd175da950ebf999b878530
