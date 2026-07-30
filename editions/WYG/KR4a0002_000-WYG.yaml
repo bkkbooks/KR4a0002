@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR4a0002/WYG/v1/juan/0
 seq: 0
-front:
-  text: 欽定四庫全書
-  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+body:
+  text: 欽定四庫全書集部一楚詞
+  hash: sha256:b1270e8c24fd4b2d6b3233ec95bfa78fb21aa27c6c63b3f3d3fc306c0bca4447
   markers:
   - {type: page-break, offset: 0, content: '', id: KR4a0002_WYG_000-1a, image: WYG1062/WYG1062-0001a.png}
-body:
-  text: 集部一楚詞
-  hash: sha256:242f5df36e18373be82e58e23f680122a294cba6be7812fef6cb83e059a4f1c1
 metadata:
   title: 楚辭
   edition:
@@ -17,4 +14,4 @@ metadata:
   source:
     repository: kanripo
     path: KR4a0002/KR4a0002_000.txt
-hash: sha256:e44b9bc1acac2335701a334de749f40d707607331cd3ca1b440e75d550b04d32
+hash: sha256:f22575bde7f765c92daaecf505aecc6202e4461fb9a92f788a736d3bb849626f

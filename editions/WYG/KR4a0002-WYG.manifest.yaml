@@ -17,7 +17,7 @@ entity_encoding:
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 assets:
   parts:
-  - {seq: 0, filename: KR4a0002_000-WYG.yaml, hash: 'sha256:e44b9bc1acac2335701a334de749f40d707607331cd3ca1b440e75d550b04d32'}
+  - {seq: 0, filename: KR4a0002_000-WYG.yaml, hash: 'sha256:f22575bde7f765c92daaecf505aecc6202e4461fb9a92f788a736d3bb849626f'}
   - {seq: 1, filename: KR4a0002_001-WYG.yaml, hash: 'sha256:933da8fdd688e0dcff3ef3e5ff2b5d02ffb4e2e144e484cf4db00e824f54c6e8'}
   - {seq: 2, filename: KR4a0002_002-WYG.yaml, hash: 'sha256:227dd6673c8a525db11240eac25408dab9bf94975e28006d64526b83864e4ea2'}
   - {seq: 3, filename: KR4a0002_003-WYG.yaml, hash: 'sha256:32e08123fd23a8735151edb8551ff27cb3594ed398907394af769f2f7a944564'}
@@ -36,7 +36,7 @@ assets:
   - {seq: 16, filename: KR4a0002_016-WYG.yaml, hash: 'sha256:858545d50da1227e67954b4e581e44c45fb268fb65ada4fae4d8464dbd71508d'}
   - {seq: 17, filename: KR4a0002_017-WYG.yaml, hash: 'sha256:c526c0f16eb7897985544e4564f367c341a664d8b62dc0a90efbe4d57f0844a5'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4a0002_000-WYG.markers.yaml, hash: 'sha256:134d7c345c656249efbbe800986d975f7b13bf23b43998c51a8102df7ee3a6f9'}
+  - {seq: 0, role: markers, filename: assets/KR4a0002_000-WYG.markers.yaml, hash: 'sha256:e917d8c91ae81d6fadc38c3d276136b582d709b9bfb8b910f4d73fa4dd9283f3'}
   - {seq: 1, role: markers, filename: assets/KR4a0002_001-WYG.markers.yaml, hash: 'sha256:29daff2eddf6d80a2328f152f661fce044e4edcfcf9a97b74757cc76b619e0e2'}
   - {seq: 2, role: markers, filename: assets/KR4a0002_002-WYG.markers.yaml, hash: 'sha256:3a7c33b463f5c8646a1cac10b958a27c9c22cdb7115d12395fc0c2b697886cf3'}
   - {seq: 3, role: markers, filename: assets/KR4a0002_003-WYG.markers.yaml, hash: 'sha256:8065906961adadd3dc3cf75ee36189723a26f1c8d52c03732767978cd3c68397'}
@@ -59,8 +59,8 @@ table_of_contents:
     marker_id: KR4a0002_WYG_000-1a
     span:
     - body
-    - 0
-    - 5
+    - 6
+    - 11
   label: juan 000
   type: section
   level: 1
@@ -224,4 +224,4 @@ table_of_contents:
   label: juan 017
   type: section
   level: 1
-hash: sha256:00a9e9510a3abd119b41fa97037cdfe1dbc0e3ebad523420fd19dcb892b5a51f
+hash: sha256:6a04f0e24af0973ca5980bea3b631858ebd7eed64d6d8114f1fbd5d71bb3468f
